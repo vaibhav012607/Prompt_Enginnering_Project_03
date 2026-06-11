@@ -1,0 +1,50 @@
+[
+  {
+    "skill": "Data Analytics",
+    "difficulty": "Intermediate",
+    "interview_focus": "Data analysis, visualization, statistics, and business insights",
+    "questions": [
+      {
+        "question": "What is Data Analytics?",
+        "expected_answer": "Data Analytics is the process of examining data to identify patterns and support decision-making."
+      }
+    ],
+    "confidence_tip": "Explain concepts with real-world examples whenever possible."
+  },
+  {
+    "skill": "DBMS",
+    "difficulty": "Beginner",
+    "interview_focus": "Database fundamentals and data management concepts",
+    "questions": [
+      {
+        "question": "What is DBMS?",
+        "expected_answer": "DBMS is software used to store, organize, and manage data efficiently."
+      }
+    ],
+    "confidence_tip": "Focus on understanding basic database concepts and terminology."
+  },
+  {
+    "skill": "Artificial Intelligence",
+    "difficulty": "Intermediate",
+    "interview_focus": "AI concepts, applications, and problem-solving approaches",
+    "questions": [
+      {
+        "question": "What is Artificial Intelligence?",
+        "expected_answer": "Artificial Intelligence enables machines to perform tasks that normally require human intelligence."
+      }
+    ],
+    "confidence_tip": "Connect AI concepts with practical applications and use cases."
+  },
+  {
+    "skill": "Machine Learning",
+    "difficulty": "Advanced",
+    "interview_focus": "Machine learning algorithms, model evaluation, and optimization",
+    "questions": [
+      {
+        "question": "What is overfitting in Machine Learning?",
+        "expected_answer": "Overfitting occurs when a model learns training data too well and performs poorly on unseen data."
+      }
+    ],
+    "confidence_tip": "Be prepared to discuss both theory and real-world implementation challenges."
+  }
+]

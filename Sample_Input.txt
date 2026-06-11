@@ -1,0 +1,25 @@
+Example 1
+
+Skill: Data Analytics
+Difficulty: Intermediate
+
+----------------------------------------
+
+Example 2
+
+Skill: DBMS
+Difficulty: Beginner
+
+----------------------------------------
+
+Example 3
+
+Skill: Artificial Intelligence
+Difficulty: Intermediate
+
+----------------------------------------
+
+Example 4
+
+Skill: Machine Learning
+Difficulty: Advanced
