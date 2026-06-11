@@ -136,4 +136,4 @@ Difficulty: Advanced
 
 ## Author
 
-Your Name
+Vaibhav Jaiswal
